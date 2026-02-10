@@ -1,0 +1,31 @@
+*{
+    background-color:lightgoldenrodyellow;
+    margin: 2px;
+    padding: 3px;
+}
+label{
+    margin-top: 10px;
+    display: block;
+    color: blueviolet;
+}
+input, textarea{
+    border-radius: 5px;
+    border: 2px solid plum;
+}
+button:hover{
+    color: brown;
+}
+button:active{
+    color: aqua;
+}
+#pp{
+    font-style: italic;
+}
+.image-container{
+    display: flex;
+    line-height: 30px;
+    gap: 10px;
+}
+p::first-letter{
+    color:blue;
+}
